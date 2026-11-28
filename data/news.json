@@ -1,8 +1,48 @@
 {
- "updated": "2026-11-28T13:10:18.116Z",
+ "updated": "2026-11-28T19:02:08.907Z",
  "news": [
   {
-   "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+   "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+   "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+   "date": "2026-11-28T18:53:00.000Z",
+   "summary": "BioWare are obviously predominantly known and loved for their single-player RPG output, given that that's where their origins lie and they found their greatest strengths amongst the likes of Mass Effect and Dragon Age . ",
+   "image": "https://assetsio.gnwcdn.com/star-wars-old-republic.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+   "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+   "date": "2026-11-28T18:02:30.000Z",
+   "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. ",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+   "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+   "date": "2026-11-28T17:47:50.000Z",
+   "summary": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play this\" kind of way, in a just simply being pleased to see an ",
+   "image": "https://assetsio.gnwcdn.com/warframe-tau.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+   "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+   "date": "2026-11-28T16:52:10.000Z",
+   "summary": "It's been a little over a year since Hollow Knight: Silksong launched after an eon of comments on Nintendo Directs asking \"SILKSONG???\", and now yesterday brought us the news that its first expansion, Sea of Sorrow, is d",
+   "image": "https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Call of Duty movie will \"probably\" feature Captain Price",
+   "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+   "date": "2026-11-28T16:33:40.000Z",
+   "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more",
+   "image": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
    "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
    "date": "2026-11-28T13:05:00.000Z",
    "summary": "Warning: spoilers for GTA 6 follow. Read more",
@@ -130,22 +170,6 @@
    "source": "Rock Paper Shotgun"
   },
   {
-   "title": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame",
-   "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
-   "date": "2026-11-27T15:16:10.000Z",
-   "summary": "Hollow Knight: Silksong developer Team Cherry debuted a special 'Cherry Time Special Presentation' today (27th November), with the aim of bringing more information to light about the game's first big DLC offering, Sea of",
-   "image": "https://assetsio.gnwcdn.com/sea-of-sorrows-silksong.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
-   "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-   "date": "2026-11-27T14:43:00.000Z",
-   "summary": "Spoilers for Chapter 1-3 of GTA 6 follow. Read more",
-   "image": "https://assetsio.gnwcdn.com/Lucia-drive.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
    "title": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
    "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
    "date": "2026-11-27T12:52:30.000Z",
@@ -167,30 +191,6 @@
    "date": "2026-11-27T11:27:40.000Z",
    "summary": "'Yay, GTA 6 is out on consoles and lots of people are playing it' is a fairly harmless thing to say. Unless you're, I dunno, a development platform mentioning that in a post celebrating the recent success of a PS5 emulat",
    "image": "https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Dark fantasy and sudoku fuse together in unholy matrimony in Dungoku, a dungeon crawling twist on the classic puzzle game",
-   "url": "https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in-unholy-matrimony-in-dungoku-a-dungeon-crawling-twist-on-the-classic-puzzle-game",
-   "date": "2026-11-26T22:50:40.000Z",
-   "summary": "Maths is not my strong suit, I make no secret of this, so when I come face to face with something like sudoku I will admit to recoiling in fear at having to confront this issue. Numbers don't make sense to me at the best",
-   "image": "https://assetsio.gnwcdn.com/dungoku.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Your mothership is a giant pinball machine and your ball is its defence system in Appulse, a top-down roguelite shooter that's out now",
-   "url": "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now",
-   "date": "2026-11-26T21:31:10.000Z",
-   "summary": "Pinball remains such an intoxicating game because it's one where you have to constantly be on your toes. As the tiny metal sphere bats about the place, it's down to you to hit it at just the right time so as to keep rack",
-   "image": "https://assetsio.gnwcdn.com/appulse.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches",
-   "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-   "date": "2026-11-26T18:53:30.000Z",
-   "summary": "I'm a simple person. I see an anthropomorphic rat man who opens up his trench coat that is filled with regular rats in the same manner as one would with counterfeit watches in a trailer for a video game, I add it to my w",
-   "image": "https://assetsio.gnwcdn.com/hark-the-ghoul.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Rock Paper Shotgun"
   }
  ]
