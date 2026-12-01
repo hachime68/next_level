@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-01T14:16:22.872Z",
+ "updated": "2026-12-01T20:12:02.600Z",
  "news": [
+  {
+   "title": "\"Human developers should be at the forefront of software development\": The engine behind Undertale, GameMaker, is introducing guidelines for AI contributions",
+   "url": "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefront-of-software-development-the-engine-behind-undertale-gamemaker-is-introducing-guidelines-for-ai-contributions",
+   "date": "2026-12-01T19:00:00.000Z",
+   "summary": "As certain engines continue to sh*t the bed when it comes to genAI, there are some that are taking a firmer stance. Earlier this year, Godot, the engine behind Slay the Spire 2, introduced some policies around genAI , pu",
+   "image": "https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Solve murderous crimes from one perspective and plot them in another in KILLUMINATE, an ominous-looking visual novel from the devs behind Fata Morgana",
+   "url": "https://www.rockpapershotgun.com/solve-murderous-crimes-from-one-perspective-and-plot-them-in-another-in-killuminate-an-ominous-looking-visual-novel-from-the-devs-behind-fata-morgana",
+   "date": "2026-12-01T18:30:00.000Z",
+   "summary": "I'm still yet to make it all the way through The House In Fata Morgana (can you blame me, it's 30 hours straight of reading!), but what I have experienced quite effectively sucked me into its enigmatic world. I should pr",
+   "image": "https://assetsio.gnwcdn.com/killuminate.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonored studio",
+   "url": "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
+   "date": "2026-12-01T17:55:40.000Z",
+   "summary": "Last month it was reported that amongst the several potential buyers of what remains of Arkane included, regionally appropriately, Ubisoft . The deal being discussed with the Assassin's Creed studio wasn't locked into pl",
+   "image": "https://assetsio.gnwcdn.com/best-immersive-sims-dishonored-2.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Blizzard form a new team dedicated to their \"foundational\" Warcraft, StarCraft and Diablo games, as World of Warcraft undergoes an executive producer switch",
+   "url": "https://www.rockpapershotgun.com/blizzard-form-a-new-team-dedicated-to-their-foundational-warcraft-starcraft-and-diablo-games-as-world-of-warcraft-undergoes-an-executive-producer-switch",
+   "date": "2026-12-01T17:27:50.000Z",
+   "summary": "World of Warcraft has undergone a change in executive producers, with Holly Longdale stepping aside from the gig she's held since 2022 in favour of Ion Hazzikostas. Longdale is sticking around at Blizzard, though, to hea",
+   "image": "https://assetsio.gnwcdn.com/world-of-warcraft-midnight-blizzard-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+   "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+   "date": "2026-12-01T16:22:10.000Z",
+   "summary": "Today, Capcom posted an announcement about how it's leveraging community voices in the development of Monster Hunter Wilds Ascendance to - hopefully - make a better final product. This isn't a surprise: the release of th",
+   "image": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+   "url": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+   "date": "2026-12-01T16:14:40.000Z",
+   "summary": "Steam's dominance of the PC platform has often been described as a functional monopoly, given the store's sheer scale and reach compared to all its competitors. That sentiment is most frequently shared by game developers",
+   "image": "https://assetsio.gnwcdn.com/steam_share_image.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "\"Expectations have changed\": Unknown Worlds reflect on Subnautica 2's early access voyage, as the huge Tar Trek update goes live",
+   "url": "https://www.rockpapershotgun.com/expectations-have-changed-unknown-worlds-reflect-on-subnautica-2s-early-access-voyage-as-the-huge-tar-trek-update-goes-live",
+   "date": "2026-12-01T16:00:00.000Z",
+   "summary": "Rejoice, fans of sludge &ndash; the deadly aquatic paradise that is Subnautica 2 has been given a nourishing injection of tar. Tar! The roofer's best friend! Peatjuice! Caulker's custard! La Brea Treacle! You'll find loa",
+   "image": "https://assetsio.gnwcdn.com/1.-SN2_Tar-Trek-Update_PR-Release.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\"",
+   "url": "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
+   "date": "2026-12-01T15:28:30.000Z",
+   "summary": "As part of an upcoming overhaul to the school curriculum in England (and only England, at least), UK Education Secretary Lucy Powell has announced that several new subjects will be added to the GCSE lineup, including eng",
+   "image": "https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+   "date": "2026-12-01T15:18:20.000Z",
+   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix re",
+   "image": "https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
   {
    "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
    "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
@@ -120,78 +192,6 @@
    "summary": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay content\" and additional stories are on the wa",
    "image": "https://assetsio.gnwcdn.com/2-(1)-(1).png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Eurogamer"
-  },
-  {
-   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
-   "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
-   "date": "2026-11-30T19:45:10.000Z",
-   "summary": "Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is bringing back fan favourite characters from the ",
-   "image": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
-   "url": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
-   "date": "2026-11-30T18:24:50.000Z",
-   "summary": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new Fallout game - Jill B",
-   "image": "https://assetsio.gnwcdn.com/fallout-new-vegas_ykpUnUC.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "EA turn BioWare's website into a corporate tombstone, leading fans to independently archive 18 years worth of Mass Effect and Dragon Age blogs and news",
-   "url": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
-   "date": "2026-11-30T18:00:00.000Z",
-   "summary": "BioWare are gone , and not only that, but the storied RPG studio's website now redirects a statement on EA's site declaring that BioWare are gone. That means folks missing the Mass Effect and Dragon Age makers can't even",
-   "image": "https://assetsio.gnwcdn.com/bioware-staff-canadian-gov-support-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
-   "date": "2026-11-30T17:59:30.000Z",
-   "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more",
-   "image": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
-   "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
-   "date": "2026-11-30T17:30:00.000Z",
-   "summary": "In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a \"bolter-blob\". That is, a colossal combined-arms force that barges indiscriminately through ",
-   "image": "https://assetsio.gnwcdn.com/20261128224135_1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
-   "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
-   "date": "2026-11-30T13:30:00.000Z",
-   "summary": "Everything's fine. It's all cool. You really should relax. \"Nobody's forcing anybody to build anything they don't want to\". Some of these are things you might feasibly say to a person if you were, for example pointing a ",
-   "image": "https://assetsio.gnwcdn.com/iron-galaxy-deny-fallout-remasters-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
-   "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
-   "date": "2026-11-30T12:43:00.000Z",
-   "summary": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr. Cadbury, we tried but... well, in you go",
-   "image": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
-   "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
-   "date": "2026-11-30T10:24:30.000Z",
-   "summary": "RuneScape developers Jagex have confirmed a data breach which potentially saw players' email addresses, hashed passwords, and authenticator token information accessed by an unauthorised third-party. The studio said they'",
-   "image": "https://assetsio.gnwcdn.com/runescape-2026-roadmap-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "The Sunday Papers",
-   "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
-   "date": "2026-11-29T11:00:00.000Z",
-   "summary": "Sundays are quiet days spent running a jewellery shop. You keep the glass cases dust-free. You exchange pleasant glances with the security guard and imagine what it might be like to snuggle up next to him at night. You h",
-   "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
   }
  ]
 }
