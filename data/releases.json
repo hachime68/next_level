@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:57:30.413Z",
+ "updated": "2026-12-01T08:35:57.003Z",
  "games": [
   {
    "name": "Beautiful Light",
@@ -66,6 +66,18 @@
    ]
   },
   {
+   "name": "Always With You: Meow & Mystery",
+   "released": "2026-12-07",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
+   "url": "https://rawg.io/games/always-with-you-meow-mystery",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
    "name": "Elements Destiny",
    "released": "2026-12-07",
    "platforms": [
@@ -101,6 +113,20 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/928/928f941b3ea455cd3d8b46a8e862c040.jpg",
    "url": "https://rawg.io/games/havencraft",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Taboo University Book Two",
+   "released": "2026-12-10",
+   "platforms": [
+    "PC",
+    "macOS",
+    "Linux"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/b55/b55a2ff7380808c2d7bbafd6216cd716.jpg",
+   "url": "https://rawg.io/games/taboo-university-book-two",
    "sources": [
     "RAWG"
    ]
@@ -217,6 +243,18 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/dbc/dbc40562835a65b68ad230fc90d83c83.jpg",
    "url": "https://rawg.io/games/lelu",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "PRISON OF HUSKS",
+   "released": "2027-01-26",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/089/089b680269e48c537ec1a7cb73177ff9.jpg",
+   "url": "https://rawg.io/games/prison-of-husks",
    "sources": [
     "RAWG"
    ]
