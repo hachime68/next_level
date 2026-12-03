@@ -1,8 +1,88 @@
 {
- "updated": "2026-12-03T14:24:55.508Z",
+ "updated": "2026-12-03T20:06:29.351Z",
  "news": [
   {
-   "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+   "title": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
+   "url": "https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-open-letter-over-the-studios-rto-mandate-claiming-staff-were-discouraged-from-taking-legal-action-against-the-company",
+   "date": "2026-12-03T19:07:00.000Z",
+   "summary": "Ubisoft are obviously trying to put themselves in everyone's good books this year. That's why there's been layoffs more times this year than you can shake a stick at! Not to mention a return-to-office mandate that led to",
+   "image": "https://assetsio.gnwcdn.com/rayman-legends-retold_0000_heroes-on-a-walk.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+   "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+   "date": "2026-12-03T18:18:10.000Z",
+   "summary": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced t",
+   "image": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
+   "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
+   "date": "2026-12-03T17:30:00.000Z",
+   "summary": "It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago ), but here we are with an actual trailer. One that even has gameplay! And a release date! In this game industry? ",
+   "image": "https://assetsio.gnwcdn.com/marvels-iron-man.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "CD Projekt Red seems to confirm a Witcher 4 showing at next week's The Game Awards",
+   "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red",
+   "date": "2026-12-03T17:13:30.000Z",
+   "summary": "It seems as though we're going to get a new look at The Witcher 4 during The Game Awards next week. Read more",
+   "image": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+   "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+   "date": "2026-12-03T16:59:50.000Z",
+   "summary": "Unionised QA workers at Call of Duty makers Activision have voted to ratify their first union contract after two years of negotiations. The collective bargaining agreement they've locked in will apply to more than 260 qu",
+   "image": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "\"Flight, fight, forge\" - EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+   "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+   "date": "2026-12-03T16:01:20.000Z",
+   "summary": "EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed four years ago . After the full reveal trailer was teased yesterday , EA today showed a full three-minute vi",
+   "image": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Santa Ragione's Horses gets a special anniversary edition about a year after being barred from Steam and the Epic store",
+   "url": "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-anniversary-edition-about-a-year-after-being-barred-from-steam-and-the-epic-store",
+   "date": "2026-12-03T16:00:00.000Z",
+   "summary": "Horror game Horses, which was denied releases on both Steam and the Epic Games Store last year as a result of both platform holders deeming it to violate their rules regarding adult content, has now gotten a special anni",
+   "image": "https://assetsio.gnwcdn.com/20_vv9ZvUi.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims",
+   "url": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
+   "date": "2026-12-03T15:31:20.000Z",
+   "summary": "Build a Rocket Boy (BARB), makers of panned action game MindsEye , appear to have quietly pulled a DLC mission which CEO Mark Gerhard claimed shared \"some of the evidence of the sabotage\" the studio's execs believe the g",
+   "image": "https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+   "date": "2026-12-03T15:05:00.000Z",
+   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail ",
+   "image": "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
+   "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+   "date": "2026-12-03T14:45:00.000Z",
+   "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a var",
+   "image": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Amid ongoing legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
    "url": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
    "date": "2026-12-03T14:13:20.000Z",
    "summary": "A controversial mission in MindsEye called Blacklisted has suddenly been removed from the game. The mission, which tasks you with hunting down an influencer who is supposedly part of a sabotage plot, mimics a narrative t",
@@ -90,30 +170,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-   "url": "https://www.eurogamer.net/ea-first-look-marvels-iron-man",
-   "date": "2026-12-02T19:09:20.000Z",
-   "summary": "Marvel's Iron Man is finally getting its first gameplay trailer tomorrow, EA has announced, four years after the superhero romp's initial reveal and weeks after unfinished footage from the game seemingly leaked online. R",
-   "image": "https://assetsio.gnwcdn.com/EA-Marvel-Motive-Iron-Man-teaser-image.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-   "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
-   "date": "2026-12-02T17:52:30.000Z",
-   "summary": "For the first time in series history, State of Decay 3 is entering early access next year. Developer Undead Labs has also found a new publisher after splitting from former owner Xbox, and promised the zombie threequel is",
-   "image": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
-   "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
-   "date": "2026-12-02T17:32:20.000Z",
-   "summary": "Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second triple-A game project that sounds similar to GT",
-   "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
    "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
    "url": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
    "date": "2026-12-02T17:27:10.000Z",
@@ -135,62 +191,6 @@
    "date": "2026-12-02T17:00:10.000Z",
    "summary": "Last month, the devs behind the slightly Fire Emblemy and relatively raunchy Food Devils received an, at the time, indefinite delay . Developer Studio Daimon cited the now common knowledge backlog Valve are currently dea",
    "image": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-   "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
-   "date": "2026-12-02T16:07:30.000Z",
-   "summary": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly overwhelming amounts ",
-   "image": "https://assetsio.gnwcdn.com/itch-steam-fest.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
-   "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-   "date": "2026-12-02T15:58:30.000Z",
-   "summary": "Subversive horror game Horses, which found itself embroiled in controversy last year when both Steam and Epic refused to sell it on their stores, celebrates its first birthday this week. And to mark the occasion, develop",
-   "image": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative",
-   "url": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative",
-   "date": "2026-12-02T12:30:00.000Z",
-   "summary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent \"substantial increase\" in game submissions, meanwhile failing to mention ho",
-   "image": "https://assetsio.gnwcdn.com/itchio-logo.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Screamer 2026 is an unlikely revamp, and an unexpectedly captivating arcade racer",
-   "url": "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-an-unexpectedly-captivating-arcade-racer",
-   "date": "2026-12-02T12:00:20.000Z",
-   "summary": "Your hand approaches door #2, pushes down the handle, and barely opens a jot as your body&rsquo;s inertia sends you cheekbone-first into the solid pine frame. No, not like that, silly, you need to use both hands at once.",
-   "image": "https://assetsio.gnwcdn.com/Screamer-Advent-Calendar-2026.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Cyberpunk 2077 modders jam Edgerunners 2's Capri into V's busy brain, in case you fancy another misbehaving construct with its own quests and quirks",
-   "url": "https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2s-capri-into-vs-busy-brain-in-case-you-fancy-another-misbehaving-construct-with-its-own-quests-and-quirks",
-   "date": "2026-12-02T11:22:40.000Z",
-   "summary": "It's not enough to have one weirdo hanging around between your ears who'll pop out to stretch their legs and interfere with your business. That seems to be the logic of a new Cyberpunk 2077 mod which jams Capri , the Ara",
-   "image": "https://assetsio.gnwcdn.com/cyberpunk-2077-edgerunners-2-capri-mod-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a \"voluntary severance program\"",
-   "url": "https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program",
-   "date": "2026-12-02T10:20:30.000Z",
-   "summary": "Paradox Interactive, the publisher behind simmy giants like Crusader Kings , Cities: Skylines and the upcoming Afterworld, are avoiding having to say they're doing layoffs by offering their Swedish staffers a \"voluntary ",
-   "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April",
-   "url": "https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april",
-   "date": "2026-12-01T22:58:10.000Z",
-   "summary": "It's always a good day for a modern re-release of an old RPG I've never heard of! That day isn't quite upon us just yet, but it will be soon enough for the original two Lufia games, a pair of RPGs from the SNES era that ",
-   "image": "https://assetsio.gnwcdn.com/lufia.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Rock Paper Shotgun"
   }
  ]
