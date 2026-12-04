@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-03T20:06:29.351Z",
+ "updated": "2026-12-04T02:28:44.750Z",
  "games": [
-  {
-   "name": "Cronos: Lazarus",
-   "released": "2026-12-03",
-   "platforms": [
-    "PC",
-    "PlayStation 5",
-    "Xbox Series S/X"
-   ],
-   "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
-   "url": "https://rawg.io/games/cronos-lazarus",
-   "sources": [
-    "RAWG"
-   ]
-  },
-  {
-   "name": "Rayman Legends Retold",
-   "released": "2026-12-03",
-   "platforms": [
-    "PC",
-    "PlayStation 5",
-    "Xbox Series S/X"
-   ],
-   "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-   "url": "https://rawg.io/games/rayman-legends-retold",
-   "sources": [
-    "RAWG"
-   ]
-  },
   {
    "name": "Always With You: Meow & Mystery",
    "released": "2026-12-07",
