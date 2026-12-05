@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:36:45.513Z",
+ "updated": "2026-12-05T07:24:49.666Z",
  "games": [
   {
    "name": "Always With You: Meow & Mystery",
@@ -54,6 +54,30 @@
    ]
   },
   {
+   "name": "Rig'n'Roll: GOLD",
+   "released": "2026-12-08",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/4ad/4ad39f0e603cee695bc1e14c84a29271.jpg",
+   "url": "https://rawg.io/games/rignroll-gold",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Theatre of War: Rearmed",
+   "released": "2026-12-08",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/f88/f886302d8a2f201068590f834858673a.jpg",
+   "url": "https://rawg.io/games/theatre-of-war-rearmed",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
    "name": "Taboo University Book Two",
    "released": "2026-12-10",
    "platforms": [
@@ -75,6 +99,18 @@
    ],
    "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg",
    "url": "https://rawg.io/games/path-of-exile-2",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Sanitarium Enhanced",
+   "released": "2026-12-14",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
+   "url": "https://rawg.io/games/sanitarium-enhanced",
    "sources": [
     "RAWG"
    ]
@@ -133,6 +169,18 @@
    ]
   },
   {
+   "name": "Shutter Story",
+   "released": "2027-01-18",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/a7d/a7d86f23da1614e11b6736e831f3e5dc.jpg",
+   "url": "https://rawg.io/games/shutter-story",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
    "name": "Titan Quest 2",
    "released": "2027-01-19",
    "platforms": [
@@ -184,6 +232,42 @@
    ]
   },
   {
+   "name": "Panzer Dragoon Zwei: Remake",
+   "released": "2027-01-20",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/0b3/0b317593fa0e67d68997fe2ab1d4ea68.jpg",
+   "url": "https://rawg.io/games/panzer-dragoon-zwei-remake",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Pry Into the Void",
+   "released": "2027-01-20",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/e54/e5469001913de40130f5f76100baa5bf.jpg",
+   "url": "https://rawg.io/games/pry-into-the-void-2",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Ardenfall",
+   "released": "2027-01-24",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/4fb/4fb4ae883cad00b1dedc94f965dbfd4a.jpg",
+   "url": "https://rawg.io/games/ardenfall",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
    "name": "PRISON OF HUSKS",
    "released": "2027-01-26",
    "platforms": [
@@ -191,6 +275,18 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/089/089b680269e48c537ec1a7cb73177ff9.jpg",
    "url": "https://rawg.io/games/prison-of-husks",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Eyes Of The ElderWood",
+   "released": "2027-01-28",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/81a/81a992ae945ab3b8a3ab6dd08973a70d.jpg",
+   "url": "https://rawg.io/games/eyes-of-the-elderwood",
    "sources": [
     "RAWG"
    ]
