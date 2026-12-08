@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-07T19:33:34.202Z",
+ "updated": "2026-12-08T01:28:10.710Z",
  "games": [
-  {
-   "name": "Always With You: Meow & Mystery",
-   "released": "2026-12-07",
-   "platforms": [
-    "PC"
-   ],
-   "image": "https://media.rawg.io/media/screenshots/dd7/dd77766183d10d2f5a450970502fb5fd.jpg",
-   "url": "https://rawg.io/games/always-with-you-meow-mystery",
-   "sources": [
-    "RAWG"
-   ]
-  },
-  {
-   "name": "Elements Destiny",
-   "released": "2026-12-07",
-   "platforms": [
-    "PC",
-    "macOS",
-    "Linux"
-   ],
-   "image": "https://media.rawg.io/media/screenshots/afd/afd48dc02c76ee43edf376c4f9e7788e.jpg",
-   "url": "https://rawg.io/games/elements-destiny",
-   "sources": [
-    "RAWG"
-   ]
-  },
   {
    "name": "Guns of Eschaton",
    "released": "2026-12-08",
@@ -440,6 +414,20 @@
    ],
    "image": "https://media.rawg.io/media/games/209/209e902168fcde856bd22a1bda90013e.jpg",
    "url": "https://rawg.io/games/no-rest-for-the-wicked-2024",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Exodus (Archetype Entertainment)",
+   "released": "2027-04-07",
+   "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series S/X"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/c78/c786d190185de97aa21a0ed1ababd3d3.jpg",
+   "url": "https://rawg.io/games/exodus-archetype-entertainment",
    "sources": [
     "RAWG"
    ]
