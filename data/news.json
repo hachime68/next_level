@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-08T07:32:12.100Z",
+ "updated": "2026-12-08T13:30:08.766Z",
  "news": [
+  {
+   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+   "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+   "date": "2026-12-08T13:04:40.000Z",
+   "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all do",
+   "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities",
+   "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
+   "date": "2026-12-08T13:00:00.000Z",
+   "summary": "A new major update has kicked Helldivers 2 's galactic war into high gear again, this time by unleashing waves of Automaton ships in a fresh robo-offensive. The bots have new enemies among them and ships you'll have to t",
+   "image": "https://assetsio.gnwcdn.com/helldivers-2-major-update-wings-of-annihilation-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+   "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+   "date": "2026-12-08T12:35:20.000Z",
+   "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update . The patch notes list the reasoning as bein",
+   "image": "https://assetsio.gnwcdn.com/Portal-2-Co-op.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+   "date": "2026-12-08T12:21:30.000Z",
+   "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more",
+   "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+   "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+   "date": "2026-12-08T12:19:50.000Z",
+   "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week. Read more",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Forza Horizon 6 kept up the series' relentless presence in the racing game podium places this year, despite some seriously swift competition",
+   "url": "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relentless-presence-in-the-racing-game-podium-places-this-year-despite-some-seriously-swift-competition",
+   "date": "2026-12-08T12:01:00.000Z",
+   "summary": "As one door opens, another slams shut. In this case it&rsquo;s the driver&rsquo;s side door of a 2022 Acura NSX Type S, and you&rsquo;ve just entombed yourself in this low-slung sliver of roaring metal with the understan",
+   "image": "https://assetsio.gnwcdn.com/Forza-Horizon-6-Advent-Calendar-2026.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
+   "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
+   "date": "2026-12-08T11:26:50.000Z",
+   "summary": "A boilerplate disclosure that \"generative AI may have been used\" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged. The disclosure, which is vague to the poin",
+   "image": "https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+   "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+   "date": "2026-12-08T11:11:20.000Z",
+   "summary": "A sequel to Back 4 Blood , neatly titled Back 4 Blood 2, appears to have leaked. A listing of an upcoming closed beta test for the game popped up on Steam, suggesting an impending release. Read more",
+   "image": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+   "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
+   "date": "2026-12-08T10:44:20.000Z",
+   "summary": "Arkheron , Bonfire Studio's debut isometric battle royale that launched into early access just two weeks ago, will be shutting down on December 31st, as announced in a blog post by the team. The death of Arkheron also he",
+   "image": "https://assetsio.gnwcdn.com/Arkheron.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
+   "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+   "date": "2026-12-08T09:51:30.000Z",
+   "summary": "It looks like Capcom has got yet another big hit on its hands, as the publisher announced overnight that this year's samurai-flavoured action-adventure romp, Onimusha: Way of the Sword, has passed two million sales. The ",
+   "image": "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+   "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+   "date": "2026-12-08T09:20:40.000Z",
+   "summary": "Valve has disabled Portal 2 's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, though Valve didn't say why the feature was removed. Read more",
+   "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
   {
    "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
    "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
@@ -90,22 +178,6 @@
    "source": "Eurogamer"
   },
   {
-   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-   "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
-   "date": "2026-12-07T11:23:30.000Z",
-   "summary": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate about what's next - another reboot? Apparently not. Read more",
-   "image": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
-   "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-   "date": "2026-12-07T11:22:20.000Z",
-   "summary": "In a new post over on its dedicated website, Nintendo has announced the release date for Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass. The downloadable content, complete with a free version 1.2.0 update, wil",
-   "image": "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
    "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
    "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
    "date": "2026-12-07T10:08:30.000Z",
@@ -114,84 +186,12 @@
    "source": "Rock Paper Shotgun"
   },
   {
-   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-   "date": "2026-12-07T09:21:20.000Z",
-   "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that",
-   "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
    "title": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men",
    "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
    "date": "2026-12-06T22:58:30.000Z",
    "summary": "There is a borderline obsession with the idea of openness in games that I can occasionally find frustrating because the particularity of concentrated, linear design is something that really shouldn't be ignored. Don't ge",
    "image": "https://assetsio.gnwcdn.com/skarven.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
-   "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
-   "date": "2026-12-06T21:27:00.000Z",
-   "summary": "My number one rule when it comes to creature collectors is that I have to like the guys. Nothing else matters! Okay maybe the mechanics do a little bit, but they really are secondary to having guys that I actually want t",
-   "image": "https://assetsio.gnwcdn.com/whos-aller.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
-   "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-   "date": "2026-12-06T18:53:00.000Z",
-   "summary": "Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan \"PlayerUnknown\" Greene, laid off an unspecified amount of staff and confirmed that development",
-   "image": "https://assetsio.gnwcdn.com/prologue-go-wayback_KBSoguq.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
-   "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-   "date": "2026-12-06T18:10:30.000Z",
-   "summary": "Whenever I see Forager I think, \"oh, the main guy from Fez jumped ship, did he?\" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired ",
-   "image": "https://assetsio.gnwcdn.com/forager-kingdoms.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
-   "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
-   "date": "2026-12-06T17:00:20.000Z",
-   "summary": "You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable. In this particular case I'm talking about Crusader Kings 3 and, specifically, its most rece",
-   "image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-   "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-   "date": "2026-12-06T12:14:50.000Z",
-   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way th",
-   "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
-   "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-   "date": "2026-12-06T12:00:00.000Z",
-   "summary": "C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes. Be",
-   "image": "https://assetsio.gnwcdn.com/TR-49-Advent-Calendar-2026.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-   "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-   "date": "2026-12-05T11:40:40.000Z",
-   "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the cri",
-   "image": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-   "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-   "date": "2026-12-05T08:00:00.000Z",
-   "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - ",
-   "image": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
   }
  ]
 }
