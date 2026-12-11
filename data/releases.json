@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:52:01.669Z",
+ "updated": "2026-12-11T19:36:18.958Z",
  "games": [
   {
    "name": "Path of Exile 2",
@@ -379,6 +379,20 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
    "url": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "The Expanse: Osiris Reborn",
+   "released": "2027-03-27",
+   "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series S/X"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
+   "url": "https://rawg.io/games/the-expanse-osiris-reborn",
    "sources": [
     "RAWG"
    ]
