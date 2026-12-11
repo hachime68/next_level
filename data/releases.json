@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:51:42.868Z",
+ "updated": "2026-12-11T07:59:17.871Z",
  "games": [
   {
    "name": "Path of Exile 2",
@@ -337,6 +337,20 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/d7b/d7b9d1c746c1808c681196631ffaae7a.jpg",
    "url": "https://rawg.io/games/trainwatch",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Resident Evil Requiem: Echoes of Spencer",
+   "released": "2027-03-19",
+   "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series S/X"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
+   "url": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
    "sources": [
     "RAWG"
    ]
