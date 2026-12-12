@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:46:43.005Z",
+ "updated": "2026-12-12T13:29:54.921Z",
  "games": [
   {
    "name": "Sanitarium Enhanced",
@@ -367,6 +367,18 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/728/728fef0e568fca184a90d0a0215eb109.jpeg",
    "url": "https://rawg.io/games/resident-evil-requiem-echoes-of-spencer",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "MR. RECORDS",
+   "released": "2027-03-24",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/15a/15ab5f2136b8faa2ce29bafe3d2014b5.jpg",
+   "url": "https://rawg.io/games/mr-records",
    "sources": [
     "RAWG"
    ]
