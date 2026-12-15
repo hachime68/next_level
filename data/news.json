@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-15T13:52:34.166Z",
+ "updated": "2026-12-15T19:36:28.864Z",
  "news": [
+  {
+   "title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
+   "url": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
+   "date": "2026-12-15T18:07:40.000Z",
+   "summary": "There's been a lot of change at Ubisoft over the past year, mainly negative, given all of the layoffs they've been doing and that AI-focused studio they set up. Today brings some what I would describe as neutral news for",
+   "image": "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
+   "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
+   "date": "2026-12-15T17:30:00.000Z",
+   "summary": "Progenitor of the bullet heaven Vampire Survivors is somehow celebrating its fifth anniversary since launching into early access later this week. There have been countless updates and scores of DLC over the years, but al",
+   "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
+   "url": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
+   "date": "2026-12-15T17:00:00.000Z",
+   "summary": "You don't need me to tell you that the Final Fantasy VII remake series comprises some big games , both in regards to their scope &mdash; who knew you could make an entire game just out of Midgar? &mdash; and their file s",
+   "image": "https://assetsio.gnwcdn.com/Cloud_8PlOAkd.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+   "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+   "date": "2026-12-15T15:43:10.000Z",
+   "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal actio",
+   "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
+   "url": "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more",
+   "date": "2026-12-15T15:36:20.000Z",
+   "summary": "Following a little over a month of downtime, since October 27th, Street Fighter V is finally back online and fully functional, alongside being relisted on Steam and the Playstation Store. In case you missed it, the fight",
+   "image": "https://assetsio.gnwcdn.com/Gill.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Build a weapons factory on a mech's back to fend off hordes of space bugs in Crawlers, a game of frenzied optimisation",
+   "url": "https://www.rockpapershotgun.com/build-a-weapons-factory-on-a-mechs-back-to-fend-off-hordes-of-space-bugs-in-crawlers-a-game-of-frenzied-optimisation",
+   "date": "2026-12-15T14:45:00.000Z",
+   "summary": "As I mentioned in this week's Maw , Crawlers is laser-targeted to my most basic instincts: mechs, factory automation, and bullet heavens. You play a mech pilot surviving on the bug-infested surface of a desert planet, sc",
+   "image": "https://assetsio.gnwcdn.com/Crawlers-bug-fight.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Ciri is replacing Geralt in The Witcher 4, but the White Wolf isn't quite out of the picture just yet: \"We want to say that his story has ended in a way\"",
+   "url": "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way",
+   "date": "2026-12-15T14:16:30.000Z",
+   "summary": "Making a change from the series thus far, The Witcher 4 will be headlined by Ciri, taking the place of previous mainstay Geralt for a new trilogy with her at the head. In an interview with GamesBeat , production designer",
+   "image": "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
   {
    "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
    "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
@@ -130,68 +186,12 @@
    "source": "Eurogamer"
   },
   {
-   "title": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
-   "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
-   "date": "2026-12-14T13:14:00.000Z",
-   "summary": "You may well know that The Maw has far more than our measly five senses. As well as taste, touch, hearing, sight, and smell, the Maw can do things like tell the temperature of a beverage from a distance, so it never find",
-   "image": "https://assetsio.gnwcdn.com/retro-rail-japan-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
    "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
    "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
    "date": "2026-12-14T13:06:30.000Z",
    "summary": "I am a big fan of the Nioh games. You can probably tell from my review of this year's Nioh 3 ; I called it a \"historical high\" for developer Team Ninja, noting that I was particularly impressed by how \"the series, after ",
    "image": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Eurogamer"
-  },
-  {
-   "title": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
-   "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
-   "date": "2026-12-14T12:30:00.000Z",
-   "summary": "Hollow Knight: Silksong 's first major expansion, Sea of Sorrow, arrived right at the end of last week. Team Cherry haven't wasted any time following it up with a patch this fine Monday, with said update taking aim at ho",
-   "image": "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-   "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-   "date": "2026-12-14T12:11:00.000Z",
-   "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read",
-   "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "By drawing blood from all its best predecessors, Castlevania: Belmont’s Curse became the PC entry point the series deserved",
-   "url": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
-   "date": "2026-12-14T12:01:00.000Z",
-   "summary": "Time is nothing to a vampire. Sleeping upside-down for a month? Easy. Staying wrinkle-free after two centuries? A doddle. Seven-year wait for Silksong to come out? Child, that went by like - snap - that. But you are no v",
-   "image": "https://assetsio.gnwcdn.com/Castlevania-Belmonts-Curse-Advent-Calendar-2026-new.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
-   "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
-   "date": "2026-12-14T10:33:00.000Z",
-   "summary": "EVE Online developers Fenris Creations have suffered a data breach which saw a third-party gain access to account information, the studio have confirmed. The breach exposed email addresses, account usernames and characte",
-   "image": "https://assetsio.gnwcdn.com/eve-online-google-deepmind-ai-research-01.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
-   "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
-   "date": "2026-12-13T12:00:10.000Z",
-   "summary": "What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Advent Calendar Station to ",
-   "image": "https://assetsio.gnwcdn.com/Dreadline-Express-Advent-Calendar-2026.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "The Sunday Papers",
-   "url": "https://www.rockpapershotgun.com/the-sunday-papers-840",
-   "date": "2026-12-13T10:00:00.000Z",
-   "summary": "Sundays are for finally getting over jetlag. A week of waking up at 4am to stare at the ceiling cursing your brain's inability to cope with a minor thing like passing through nine timezones must come to an end, surely. O",
-   "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
   }
  ]
 }
