@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:57:13.574Z",
+ "updated": "2026-12-19T12:54:31.328Z",
  "games": [
   {
    "name": "Prince of Persia: The Sands of Time Remake",
@@ -77,6 +77,20 @@
    ],
    "image": "https://media.rawg.io/media/screenshots/0ae/0ae34654385319030dae9890f1c7e4c6.jpg",
    "url": "https://rawg.io/games/usual-june",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Broken Sword - The Smoking Mirror: Reforged",
+   "released": "2027-01-20",
+   "platforms": [
+    "PC",
+    "macOS",
+    "Linux"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/69c/69cea4faefdae5c438881fd6077b5b23.jpg",
+   "url": "https://rawg.io/games/broken-sword-the-smoking-mirror-reforged",
    "sources": [
     "RAWG"
    ]
