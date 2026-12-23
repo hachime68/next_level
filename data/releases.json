@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:45:41.393Z",
+ "updated": "2026-12-23T22:54:54.125Z",
  "games": [
   {
    "name": "Prince of Persia: The Sands of Time Remake",
@@ -35,7 +35,11 @@
   {
    "name": "Stranger Than Heaven",
    "released": "2027-01-15",
-   "platforms": [],
+   "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series S/X"
+   ],
    "image": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
    "url": "https://rawg.io/games/stranger-than-heaven",
    "sources": [
@@ -381,7 +385,7 @@
     "PlayStation 5",
     "Xbox Series S/X"
    ],
-   "image": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
+   "image": "https://media.rawg.io/media/screenshots/06f/06f914c132e93076fb6b4919b83357a0.jpg",
    "url": "https://rawg.io/games/the-expanse-osiris-reborn",
    "sources": [
     "RAWG"
