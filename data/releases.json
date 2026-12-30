@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:56:39.504Z",
+ "updated": "2026-12-30T06:21:29.898Z",
  "games": [
   {
    "name": "Prince of Persia: The Sands of Time Remake",
@@ -470,6 +470,20 @@
    ],
    "image": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
    "url": "https://rawg.io/games/final-fantasy-vii-revelations",
+   "sources": [
+    "RAWG"
+   ]
+  },
+  {
+   "name": "Lords of the Fallen 2",
+   "released": "2027-04-29",
+   "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series S/X"
+   ],
+   "image": "https://media.rawg.io/media/screenshots/887/887f377d7e4fc503bb345aac6e62eb2a.jpg",
+   "url": "https://rawg.io/games/lords-of-the-fallen-2-2",
    "sources": [
     "RAWG"
    ]
