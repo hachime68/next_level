@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-30T06:21:29.898Z",
+ "updated": "2026-12-30T19:29:43.292Z",
  "news": [
+  {
+   "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+   "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+   "date": "2026-12-30T17:12:50.000Z",
+   "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more",
+   "image": "https://assetsio.gnwcdn.com/warhammer-40k-dark-heresy_rowA3Iz.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Mark's most anticipated PC games for 2027",
+   "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
+   "date": "2026-12-30T17:00:00.000Z",
+   "summary": "2026 had video games. 2027 will have video games. Possibly not as many video games which are up my alley as this year did, at least judging by the currently announced releases, but there&rsquo;ll no doubt be ones which I",
+   "image": "https://assetsio.gnwcdn.com/most-aniticipated-mark.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+   "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+   "date": "2026-12-30T16:14:20.000Z",
+   "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more",
+   "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+   "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+   "date": "2026-12-30T16:00:00.000Z",
+   "summary": "It was tough to squeeze out Selection Box choices this year, mostly because I was way too busy in 2026 covering guidable games to play much else. Some of those were real stinkers (I'm looking at you, Crimson Desert and B",
+   "image": "https://assetsio.gnwcdn.com/Selection-box-jeremy.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
+  {
+   "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+   "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+   "date": "2026-12-30T15:01:40.000Z",
+   "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+   "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+   "date": "2026-12-30T10:11:00.000Z",
+   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that fl",
+   "image": "https://assetsio.gnwcdn.com/queens-domain-header-best-2026-no-logo.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Eurogamer"
+  },
+  {
+   "title": "The sixth RPS Christmas Cracker 2026",
+   "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+   "date": "2026-12-30T10:00:00.000Z",
+   "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Cra",
+   "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
+   "source": "Rock Paper Shotgun"
+  },
   {
    "title": "Edwin's most anticipated PC games for 2027",
    "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
@@ -122,14 +178,6 @@
    "source": "Rock Paper Shotgun"
   },
   {
-   "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-   "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-   "date": "2026-12-27T10:00:00.000Z",
-   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onim",
-   "image": "https://assetsio.gnwcdn.com/best-of-2026-header-onimusha.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
    "title": "The third RPS Christmas Cracker 2026",
    "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
    "date": "2026-12-27T10:00:00.000Z",
@@ -144,54 +192,6 @@
    "summary": "And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. Largely because I forgo",
    "image": "https://assetsio.gnwcdn.com/selection-box-callum.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
    "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "The 50 best games of 2026, ranked: 20-11",
-   "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-   "date": "2026-12-26T13:00:00.000Z",
-   "summary": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, ",
-   "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_20-11.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-   "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-   "date": "2026-12-26T12:00:00.000Z",
-   "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troublesho",
-   "image": "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-   "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
-   "date": "2026-12-26T10:00:00.000Z",
-   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from across the last 12 months. Today, Marie recalls her introduction to The Leg",
-   "image": "https://assetsio.gnwcdn.com/best-of-2026-header-ocarina.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
-  },
-  {
-   "title": "The second RPS Christmas Cracker 2026",
-   "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-   "date": "2026-12-26T10:00:00.000Z",
-   "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Cra",
-   "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "What are we all playing this weekend?",
-   "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-   "date": "2026-12-26T08:00:00.000Z",
-   "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings ",
-   "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Rock Paper Shotgun"
-  },
-  {
-   "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-   "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-   "date": "2026-12-25T08:00:00.000Z",
-   "summary": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With",
-   "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp",
-   "source": "Eurogamer"
   }
  ]
 }
